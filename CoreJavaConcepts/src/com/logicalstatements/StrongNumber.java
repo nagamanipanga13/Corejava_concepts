@@ -16,10 +16,27 @@ public class StrongNumber {
 		}else {
 			System.out.println("Given number is not a strong number");
 		}
-		
-
 	}
-	/*static boolean strong(int n) {
+	static boolean strong(int n) {
+		boolean status=false;
+		int n1=n;
+		int sum=0;
+		while(n>0) {
+			int r=n%10;
+			n/=10;
+			int fact=1;
+			for(int i=1;i<=r;i++) {
+				
+				fact*=i;
+			}
+			sum+=fact;	
+		}
+		if(sum==n1) {
+			status=true;
+		}
+		return status;
+	}
+	/*/*static boolean strong(int n) {
 		boolean status=false;
 		int sum=0;
 		int r;
@@ -45,27 +62,5 @@ public class StrongNumber {
 		}
 		return fact;
 	}*/
-	static boolean strong(int n) {
-		boolean status=false;
-		int n1=n;
-		int sum=0;
-		
-		
-		while(n>0) {
-			int r=n%10;
-			n/=10;
-			int fact=1;
-			for(int i=1;i<=r;i++) {
-				
-				fact*=i;
-			}
-			sum+=fact;
-			
-		}
-		if(sum==n1) {
-			status=true;
-		}
-		return status;
-	}
 
 }
