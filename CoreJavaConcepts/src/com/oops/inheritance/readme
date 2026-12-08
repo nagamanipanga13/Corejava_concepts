@@ -1,0 +1,29 @@
+Loan Eligibility Checking System
+A Java mini project developed using OOP – Inheritance to check customer eligibility for different types of loans.
+Loan Types
+- Personal Loan
+- Home Loan
+- Education Loan
+Parent Class – LoanImpl
+Common properties and functionalities:
+- Salary
+- Age
+- CIBIL Score
+- Aadhaar Verification
+- PAN Verification
+- Phone Verification
+- Rate of Interest
+- Loan Amount
+Child Classes
+- PersonalLoan: Personal loan-specific eligibility and document verification.
+- HomeLoan: Property value and property document verification.
+- EducationLoan: University name, course name, course duration and education loan document verification.
+Concepts Used
+- Inheritance
+- Code Reusability
+- Methods
+- Conditional Statements
+- Scanner Class
+Technologies
+- Java
+- Eclipse IDE
