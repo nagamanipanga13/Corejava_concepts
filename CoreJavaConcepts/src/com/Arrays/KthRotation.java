@@ -31,7 +31,8 @@ public class KthRotation {
 		for(int i=0;i<n-k;i++) {  // i<=2
 			System.out.print(arr[i]+" ");
 		}
-		*********************************/
+		**************  changing indexes also  *******************/
+		
 		k=k%n;
 		reverse(arr,0,n-1);
 		reverse(arr,0,k-1);

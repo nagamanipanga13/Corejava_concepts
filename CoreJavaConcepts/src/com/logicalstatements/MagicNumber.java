@@ -23,6 +23,20 @@ public class MagicNumber {
 
 	}
 	static boolean isMagic(int n) {
+	    int sum = 0;
+	    while (n > 0 || sum > 9) {
+	        if (n == 0) {
+	            n = sum;
+	            sum = 0;
+	        } else {
+	            sum += n % 10;
+	            n /= 10;
+	        }
+	    }
+
+	    return sum == 1;
+	}
+	/*static boolean isMagic(int n) {
 	    int r = 0;
 	    int sum ;
 
@@ -39,6 +53,6 @@ public class MagicNumber {
 	    }
 
 	    return n == 1;
-	}
+	}*/
 
 }

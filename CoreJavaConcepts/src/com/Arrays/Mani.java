@@ -29,7 +29,7 @@ public class Mani {
 		for (int i = 0; i < arr.length; i++) {
 			if (i % 2 == 0) {
 				for (int j = arr[i].length - 1; j >= 0; j--) {
-					if (i == (n - 1 - j)) {   // It means checks diagonal after reversing the row
+					if (i == (n - 1 - j)) {  
 						System.out.print(arr[i][j] * arr[i][j] + " ");
 					} else {
 						System.out.print(arr[i][j] + " ");

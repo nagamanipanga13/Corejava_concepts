@@ -1,6 +1,7 @@
 package com.Arrays;
 
 import java.util.Scanner;
+import java.util.Arrays;
 
 /* example Input:  {2, 3, 4, 5}
 Output: {60, 40, 30, 24} */
@@ -40,9 +41,10 @@ public class ProductOfArrayExceptItself {
 		}
 		*/
 		
-		for(int i:res) {
+		/*for(int i:res) {
 			System.out.print(i+" ");
-		}
+		}*/
+		System.out.println(Arrays.toString(res));
 		
 
 	}

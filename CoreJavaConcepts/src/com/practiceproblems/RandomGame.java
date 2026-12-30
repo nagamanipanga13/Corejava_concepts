@@ -41,7 +41,7 @@ public class RandomGame {
                 return;
             }
 
-            if (num > guess_number) {
+            else if (num > guess_number) {
                 System.out.println("Too Low! Try Again.");
             } else {
                 System.out.println("Too High! Try Again.");

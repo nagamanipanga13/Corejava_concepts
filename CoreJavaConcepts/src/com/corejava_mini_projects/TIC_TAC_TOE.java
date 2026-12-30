@@ -1,4 +1,4 @@
-/*package com.corejava_mini_projects;
+package com.corejava_mini_projects;
 
 import java.util.Scanner;
 
@@ -88,9 +88,9 @@ public class TIC_TAC_TOE {
 		}
 	}
 
-}*/
+}
 
-// ************************complete colorful Tic-Tac-Toe Java program 🎮❤️*****************************************
+/* ************************complete colorful Tic-Tac-Toe Java program 🎮❤️*****************************************
 
 package com.corejava_mini_projects;
 
@@ -261,7 +261,7 @@ public class TIC_TAC_TOE {
         System.out.println(CYAN + "=================================" + RESET);
     }
 }
-
+*/
 
 
 
